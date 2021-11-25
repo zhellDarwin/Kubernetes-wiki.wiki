@@ -24,7 +24,7 @@ To install kubernetes
 
 Type `docker images` on your CLI
 
-![image](https://drive.google.com/uc?export=view&id=1kG9LuW7qkzoDMQMOAH_BX13UruIb2B7Y)
+![image](https://github.com/zhellDarwin/Kubernetes-wiki/blob/master/Images/1.png)
 
 I'm Going to use `deathstroke45/shoppingui:latest` image to deploy it on kubernetes
 
@@ -101,34 +101,34 @@ spec:
 1. To start the local kubernetes engine
  > minikube start 
  
- ![image](https://drive.google.com/uc?export=view&id=1YMLGV_QtxvuMn6FQ8S6OjW_kf5Zfvsx6)
+ ![image](https://github.com/zhellDarwin/Kubernetes-wiki/blob/master/Images/2.png)
 
 2. To list all the namespaces in the minikube
 > kubectl get ns 
 
-![image](https://drive.google.com/uc?export=view&id=1sF-90jO-Q-xJ2RLt3-1QXhCb-8suNTAq)
+![image](https://github.com/zhellDarwin/Kubernetes-wiki/blob/master/Images/3.png)
 
 3. 
 > kubectl create ns \<namespace name>
 
-![image](https://drive.google.com/uc?export=view&id=1eVNEnQ8sUBKhte5GHV_lWtVl-V1JB4mZ)
+![image](https://github.com/zhellDarwin/Kubernetes-wiki/blob/master/Images/4.png)
 
 4. 
 > kubectl apply -f  “\<file name of the above template>” -n \<namespace name>
 
-![image](https://drive.google.com/uc?export=view&id=1DklMU0zfJt-mG2IPIy6M2qiI-NJ9CDNb)
+![image](https://github.com/zhellDarwin/Kubernetes-wiki/blob/master/Images/5.png)
 
 5.
 > kubectl logs \<pod name> -n \<namespace name>
 
-![image](https://drive.google.com/uc?export=view&id=1wrRC-bg3AUGn66wHnFsNe2z4_gU0cBLn)
+![image](https://github.com/zhellDarwin/Kubernetes-wiki/blob/master/Images/6.png)
 
 Here the container is successfully created and running 
 
 6.
 > minikube service \<service name> -n \<namespace>
 
-![image](https://drive.google.com/uc?export=view&id=1AgGIPhnsCa-dY5X1SaNg1FWC9QblebY0)
+![image](https://github.com/zhellDarwin/Kubernetes-wiki/blob/master/Images/7.png)
 
 The webpage will start running in your browser automatically.
 
