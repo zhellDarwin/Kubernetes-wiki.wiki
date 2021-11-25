@@ -74,38 +74,38 @@ kubectl create ns
 
 - To get all (service,deployment,pods) in the given namespace
 ```
-kubectl get all -n \<namespace name> 
+kubectl get all -n <namespace name> 
 ```
 
 - To get pods in the given namespace
 ```
-kubectl get pods -n \<namespace name> 
+kubectl get pods -n <namespace name> 
 ```
 - To get service in the given namespace
 ```
-kubectl get service  -n \<namespace name> 
+kubectl get service  -n <namespace name> 
 ```
 - To get deployment in the given namespace
 ```
-kubectl get deployment -n \<namespace name> 
+kubectl get deployment -n <namespace name> 
 ```
 - To get logs for the given pod (debug purpose)
 ```
-kubectl logs \<pod name> -n \<namespace name>  
+kubectl logs <pod name> -n <namespace name>  
 ```
 **note:**  you can log for the (pod, service ,deployment) just replace the respective name instead of pod name in the above commands.
 
 - Same as logs but it will describe more information
 ```
-kubectl describe \<pod name> -n \<namespace name> 
+kubectl describe <pod name> -n <namespace name> 
 ```
 - To apply what are all the things declared inside the file
 ```
-kubectl  apply -f \<file name> -n \<namespace name> 
+kubectl  apply -f <file name> -n <namespace name> 
 ```
  - To delete what are all the things declared inside the file
 ```
-kubectl  delete -f \<file name> -n \<namespace name>
+kubectl  delete -f <file name> -n <namespace name>
 ```
 
 [To know more commands](https://phoenixnap.com/kb/wp-content/uploads/2021/06/kubectl-commands-cheat-sheet-by-PhoenixNAP.pdf)
@@ -127,19 +127,19 @@ minikube start
 
 3. 
 ```
-kubectl create ns \<namespace name>
+kubectl create ns <namespace name>
 ```
 ![image](https://github.com/zhellDarwin/Kubernetes-wiki/blob/master/Images/4.png)
 
 4. 
 ```
-kubectl apply -f  “\<file name of the above template>” -n \<namespace name>
+kubectl apply -f  “<file name of the above template>” -n <namespace name>
 ```
 ![image](https://github.com/zhellDarwin/Kubernetes-wiki/blob/master/Images/5.png)
 
 5.
 ```
-kubectl logs \<pod name> -n \<namespace name>
+kubectl logs <pod name> -n <namespace name>
 ```
 ![image](https://github.com/zhellDarwin/Kubernetes-wiki/blob/master/Images/6.png)
 
@@ -147,7 +147,7 @@ Here the container is successfully created and running
 
 6.
 ```
-minikube service \<service name> -n \<namespace>
+minikube service <service name> -n <namespace>
 ```
 ![image](https://github.com/zhellDarwin/Kubernetes-wiki/blob/master/Images/7.png)
 
